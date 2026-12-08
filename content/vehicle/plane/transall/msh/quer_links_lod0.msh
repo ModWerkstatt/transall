@@ -5,26 +5,26 @@ return {
 				indices = { 
 					normal = { 
 						count = 480,
-						offset = 5320,
+						offset = 3036,
 					},
 					position = { 
 						count = 480,
-						offset = 4360,
+						offset = 2076,
 					},
 					tangent = { 
 						count = 480,
-						offset = 5800,
+						offset = 3516,
 					},
 					uv0 = { 
 						count = 480,
-						offset = 4840,
+						offset = 2556,
 					},
 				},
 			},
 		},
 		vertexAttr = { 
 			normal = { 
-				count = 1440,
+				count = 276,
 				numComp = 3,
 				offset = 1000,
 			},
@@ -34,9 +34,9 @@ return {
 				offset = 0,
 			},
 			tangent = { 
-				count = 1920,
+				count = 800,
 				numComp = 4,
-				offset = 2440,
+				offset = 1276,
 			},
 			uv0 = { 
 				count = 400,
