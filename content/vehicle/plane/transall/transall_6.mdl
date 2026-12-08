@@ -12945,7 +12945,7 @@ return {
 				runningCosts = -1,
 			},
 			seatProvider = { 
-				crewModels = { "::/characters/era_b_driver_air_indoor.mdl", },
+				crewModels = { "::/characters/characters/era_b_driver_air_indoor.mdl", },
 				drivingLicense = "AIR",
 				seats = {
 					{ 
