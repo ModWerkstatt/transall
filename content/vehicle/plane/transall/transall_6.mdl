@@ -12891,7 +12891,6 @@ return {
 				timeToFullThrust = 5,
 				topSpeed = 142.5,
 				weightEmpty = 29000,
-				weightMaxPayload = 25000,
 				wheels = { 
 					{ 
 						position = { 10.989, 0.52096, },
