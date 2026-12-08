@@ -12997,6 +12997,7 @@ return {
 				},
 				engineTransportModes = { "AIRCRAFT", },
 				entrances = { },
+				loadSpeed = 3,
 				filterTags = { "default", },
 				groupFileName = "menu_transall.mdl",
 				transportModes = { "AIRCRAFT", },
