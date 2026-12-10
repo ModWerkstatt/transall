@@ -476,7 +476,7 @@ return {
 								rudder = { 
 									forward = false,
 									params = { 
-										id = "::/vehicle/shared/ani/rudder.ani",
+										id = "ani/rudder.ani",
 									},
 									type = "FILE_REF",
 								},
@@ -484,7 +484,7 @@ return {
 							materials = { "mat/rumpf1.mtl", },
 							mesh = "msh/seite_lod0.msh",
 							name = "seite",
-							transf = { 0.989145, 0, 0.146946, 0, 0, 1, 0, 0, -0.146946, 0, 0.989145, 0, -16.124, 0, 7.4903, 1, },
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -16.124, 0, 7.4903, 1, },
 						},
 						{ 
 							animations = { 
@@ -559,14 +559,14 @@ return {
 							materials = { "mat/rumpf1.mtl", },
 							mesh = "msh/klappe_2_rechts_lod0.msh",
 							name = "klappe_2_rechts",
-							ransf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.75509, 10.789, 5.0609, 1, },
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.75509, -10.789, 5.0609, 1, },
 						},
 						{ 
 							animations = { 
 								aileron_right = { 
 									forward = false,
 									params = { 
-										id = "::/vehicle/shared/ani/aileron_right.ani",
+										id = "ani/aileron_right.ani",
 									},
 									type = "FILE_REF",
 								},
@@ -581,7 +581,7 @@ return {
 								aileron_left = { 
 									forward = false,
 									params = { 
-										id = "::/vehicle/shared/ani/aileron_left.ani",
+										id = "ani/aileron_left.ani",
 									},
 									type = "FILE_REF",
 								},
