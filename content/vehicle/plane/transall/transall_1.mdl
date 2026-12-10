@@ -491,7 +491,7 @@ return {
 								elevator = { 
 									forward = false,
 									params = { 
-										id = "ani/elevator.ani",
+										id = "ani/elevator_left.ani",
 									},
 									type = "FILE_REF",
 								},
@@ -506,7 +506,7 @@ return {
 								elevator = { 
 									forward = false,
 									params = { 
-										id = "ani/elevator.ani",
+										id = "ani/elevator_right.ani",
 									},
 									type = "FILE_REF",
 								},
@@ -536,7 +536,7 @@ return {
 								flaps = { 
 									forward = false,
 									params = { 
-										id = "ani/flaps_3.ani",
+										id = "ani/flaps_2_left.ani",
 									},
 									type = "FILE_REF",
 								},
@@ -551,7 +551,7 @@ return {
 								flaps = { 
 									forward = false,
 									params = { 
-										id = "ani/flaps_3.ani",
+										id = "ani/flaps_2_right.ani",
 									},
 									type = "FILE_REF",
 								},
@@ -1012,7 +1012,7 @@ return {
 								elevator = { 
 									forward = false,
 									params = { 
-										id = "ani/elevator.ani",
+										id = "ani/elevator_left.ani",
 									},
 									type = "FILE_REF",
 								},
@@ -1027,7 +1027,7 @@ return {
 								elevator = { 
 									forward = false,
 									params = { 
-										id = "ani/elevator.ani",
+										id = "ani/elevator_right.ani",
 									},
 									type = "FILE_REF",
 								},
@@ -1057,7 +1057,7 @@ return {
 								flaps = { 
 									forward = false,
 									params = { 
-										id = "ani/flaps_3.ani",
+										id = "ani/flaps_2_left.ani",
 									},
 									type = "FILE_REF",
 								},
@@ -1072,7 +1072,7 @@ return {
 								flaps = { 
 									forward = false,
 									params = { 
-										id = "ani/flaps_3.ani",
+										id = "ani/flaps_2_right.ani",
 									},
 									type = "FILE_REF",
 								},
@@ -1087,7 +1087,7 @@ return {
 								aileron_right = { 
 									forward = false,
 									params = { 
-										id = "::/vehicle/shared/ani/aileron_right.ani",
+										id = "ani/aileron_right.ani",
 									},
 									type = "FILE_REF",
 								},
@@ -1102,7 +1102,7 @@ return {
 								aileron_left = { 
 									forward = false,
 									params = { 
-										id = "::/vehicle/shared/ani/aileron_left.ani",
+										id = "ani/aileron_left.ani",
 									},
 									type = "FILE_REF",
 								},
